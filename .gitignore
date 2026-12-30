@@ -1,0 +1,33 @@
+﻿# Dependências
+node_modules/
+
+# Configurações privadas
+.env
+.env.*
+!.env.example
+
+# Bases de dados
+*.sqlite
+*.sqlite3
+*.db
+*-shm
+*-wal
+
+# Certificados e chaves privadas
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+
+# Certificados TLS
+certs/
+*.crt
+
+# Protótipo original com credenciais de demonstração
+MediSafe-original.html

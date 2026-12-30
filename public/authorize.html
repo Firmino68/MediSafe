@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediSafe: iniciar sessão</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><h1>MediSafe</h1><form class="card" id="f">
+<h2>Iniciar sessão</h2>
+<label>Email<input name="email" type="email" required autocomplete="username"></label>
+<label>Palavra-passe<input name="password" type="password" required autocomplete="current-password"></label>
+<div id="mfa" hidden><p id="setup"></p><label>Código TOTP (6 dígitos)<input name="totp" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label></div>
+<button>Continuar</button><p id="msg" class="err" role="alert"></p></form>
+<script src="/authorize.js"></script></main></body></html>
